@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.env
+*.local
+bun.lock
+
+# MikroORM snapshots (commit if team shares schema)
+src/migrations/.snapshot-*.json
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

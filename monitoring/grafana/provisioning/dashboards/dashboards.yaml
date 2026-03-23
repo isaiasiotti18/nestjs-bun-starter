@@ -1,0 +1,13 @@
+apiVersion: 1
+
+providers:
+  - name: nestjs-bun-starter
+    orgId: 1
+    folder: NestJS Bun Starter
+    type: file
+    disableDeletion: false
+    updateIntervalSeconds: 30
+    allowUiUpdates: true
+    options:
+      path: /etc/grafana/provisioning/dashboards
+      foldersFromFilesStructure: false

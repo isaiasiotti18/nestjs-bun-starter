@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "module": "CommonJS",
+    "declaration": true,
+    "removeComments": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "allowSyntheticDefaultImports": true,
+    "target": "ES2021",
+    "sourceMap": true,
+    "outDir": "./dist",
+    "baseUrl": "./",
+    "incremental": true,
+    "skipLibCheck": true,
+    "strictNullChecks": true,
+    "noImplicitAny": true,
+    "strictBindCallApply": true,
+    "forceConsistentCasingInFileNames": true,
+    "noFallthroughCasesInSwitch": true,
+    "paths": {
+      "@common/*": ["src/shared/*"],
+      "@config/*": ["src/infra/config/*"],
+      "@users/*": ["src/modules/users/*"],
+      "@health/*": ["src/infra/health/*"],
+      "@metrics/*": ["src/infra/metrics/*"]
+    }
+  },
+  "include": ["src/**/*", "mikro-orm.config.ts"],
+  "exclude": ["node_modules", "dist"]
+}
